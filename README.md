@@ -273,4 +273,4 @@ MIT terms with the Commons Clause condition, which bars selling the software or 
 Built by Lauren Flipo.
 
 **On The Lolo** — AI Infrastructure  
-flipperspectives@gmail.com
+263550005+flipperspectives-crypto@users.noreply.github.com
