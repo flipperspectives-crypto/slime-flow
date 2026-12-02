@@ -9,7 +9,7 @@ description = "AgentGuard: quarantine LLM agents on unconfirmed high-impact acti
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.9"
-authors = [{name = "Lauren Flipo", email = "flipperspectives@gmail.com"}]
+authors = [{name = "Lauren Flipo", email = "263550005+flipperspectives-crypto@users.noreply.github.com"}]
 keywords = ["llm", "agents", "guardrails", "quarantine", "swarm", "slime-mold", "simulation"]
 classifiers = [
     "Development Status :: 3 - Alpha",
