@@ -15,9 +15,12 @@ jobs:
         python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python-version }}
+      - name: Install uv
+        run: curl -LsSf https://astral.sh/uv/install.sh | sh
+      - name: Install Python ${{ matrix.python-version }} with uv
+        run: |
+          "$HOME/.local/bin/uv" python install ${{ matrix.python-version }} --default
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Install SDK + test deps
         run: |
           python -m pip install --upgrade pip
